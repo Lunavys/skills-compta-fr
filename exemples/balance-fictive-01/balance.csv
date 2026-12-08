@@ -1,0 +1,21 @@
+compte;libelle;solde_n;solde_n1
+101300;Capital souscrit appelé versé;-10000;-10000
+110000;Report à nouveau;-8000;-2000
+164000;Emprunts auprès des établissements de crédit;-20000;-25000
+218300;Matériel de bureau et informatique;12000;12000
+281830;Amortissements matériel informatique;-6000;-3000
+401000;Fournisseurs;-9500;-7800
+411000;Clients;-800;6200
+445660;TVA déductible sur ABS;1900;1500
+445710;TVA collectée;-4300;-3900
+471000;Compte d'attente;1250;0
+512000;Banque;58450;37650
+530000;Caisse;-420;350
+580000;Virements internes;3000;0
+606400;Fournitures administratives;2100;1900
+613200;Locations immobilières;9600;9600
+622600;Honoraires;18400;4200
+641100;Salaires;42000;40000
+645100;Cotisations URSSAF;17800;17000
+681120;Dotations aux amortissements;3000;3000
+706000;Prestations de services;-110480;-81700
