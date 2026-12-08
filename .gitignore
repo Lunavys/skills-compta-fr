@@ -1,0 +1,55 @@
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*.json
+config.local.*
+
+# --- Exports et données comptables ---
+exports/
+export/
+donnees/
+data/
+clients/
+travail/
+*FEC*.txt
+*.fec
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+*.pdf
+*.csv
+# ...sauf les jeux de test fictifs
+!exemples/**/*.csv
+
+# --- Sauvegardes et temporaires ---
+*.bak
+*.backup
+*.old
+*.tmp
+*~
+backup*/
+sauvegarde*/
+
+# --- Agents : journaux, mémoire, historiques ---
+logs/
+*.log
+.hermes/
+sessions/
+memory/
+
+# --- Système et éditeurs ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Python ---
+__pycache__/
+.venv/
+venv/
